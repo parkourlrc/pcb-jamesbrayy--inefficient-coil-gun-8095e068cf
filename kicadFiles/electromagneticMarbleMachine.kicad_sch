@@ -7995,12 +7995,6 @@
 		)
 	)
 	(junction
-		(at 270.51 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0029d195-9856-4dd4-8652-0d9827e523cb")
-	)
-	(junction
 		(at 199.39 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8011,12 +8005,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "02e05c12-f4d5-40ff-b768-95769fa7df4e")
-	)
-	(junction
-		(at 273.05 34.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "038326ec-6f4b-44fe-bb4b-8f1b96fcdd54")
 	)
 	(junction
 		(at 207.01 149.86)
@@ -8169,6 +8157,12 @@
 		(uuid "2f67e174-2f7b-4b36-a34d-cd59ed99bba5")
 	)
 	(junction
+		(at 270.51 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "30089115-d96d-47c9-b353-6a52a83a2971")
+	)
+	(junction
 		(at 190.5 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8203,6 +8197,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3a63ca77-a119-43a5-81f6-9788f1bade87")
+	)
+	(junction
+		(at 242.57 29.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3c2fbbde-a1a6-44cb-90ff-b64283d2ba52")
 	)
 	(junction
 		(at 68.58 135.89)
@@ -8265,12 +8265,6 @@
 		(uuid "4ca3be13-6e86-46eb-bb41-518d0be54121")
 	)
 	(junction
-		(at 245.11 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4f63adc8-2856-46c2-b551-429ee7def758")
-	)
-	(junction
 		(at 83.82 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8323,6 +8317,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5e0addab-f34d-49f8-ac2d-7af0a2f37c26")
+	)
+	(junction
+		(at 267.97 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5fca6239-c145-4ee6-b7c4-f73282fac343")
+	)
+	(junction
+		(at 242.57 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "604388ee-751e-4a6e-8b73-cb5bd9856d9d")
 	)
 	(junction
 		(at 59.69 177.8)
@@ -8415,6 +8421,12 @@
 		(uuid "8073feba-8d2c-4b11-8a56-d4f0ac1e989b")
 	)
 	(junction
+		(at 270.51 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "82e38c26-2371-4f05-8d1b-f834d718e552")
+	)
+	(junction
 		(at 223.52 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8475,12 +8487,6 @@
 		(uuid "9adfc513-8aef-4c2a-974b-7ce8327d2faa")
 	)
 	(junction
-		(at 266.7 16.51)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9afc5526-22a7-49e5-a919-7c91c951f664")
-	)
-	(junction
 		(at 219.71 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8497,6 +8503,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a06b672d-a492-437f-9bd4-4fa8c27778bc")
+	)
+	(junction
+		(at 265.43 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a1289b7b-dd9c-4d93-a844-3035796e34bc")
 	)
 	(junction
 		(at 130.81 102.87)
@@ -8565,6 +8577,12 @@
 		(uuid "baef033a-cf05-425c-a3b3-0f1eb9c45167")
 	)
 	(junction
+		(at 266.7 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb04e768-7c75-4550-9895-fbd73369cd8a")
+	)
+	(junction
 		(at 125.73 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8611,6 +8629,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cc71bb08-6008-4f20-b422-670619d89e85")
+	)
+	(junction
+		(at 271.78 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d0297203-3ce2-4bf3-a300-92a3d62c2652")
 	)
 	(junction
 		(at 143.51 88.9)
@@ -8685,12 +8709,6 @@
 		(uuid "e94061eb-42a8-40ee-8da1-b855f38531f2")
 	)
 	(junction
-		(at 245.11 29.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f31b622d-aefd-4f4d-9a4e-3b43fab41ec2")
-	)
-	(junction
 		(at 44.45 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8727,7 +8745,7 @@
 		(uuid "ff262c40-f5e4-4f3f-866d-6b7af8edec90")
 	)
 	(no_connect
-		(at 269.24 45.72)
+		(at 265.43 53.34)
 		(uuid "0b868977-94d0-4a10-b58b-bf1455f36070")
 	)
 	(no_connect
@@ -8745,6 +8763,15 @@
 	(no_connect
 		(at 270.51 102.87)
 		(uuid "a3632085-4ba2-4cd7-848f-89c68fc66e5a")
+	)
+	(bus_entry
+		(at 105.41 210.82)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ed80c49-cc7b-4604-adc4-2a914d584517")
 	)
 	(wire
 		(pts
@@ -8958,13 +8985,13 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 41.91) (xy 273.05 43.18)
+			(xy 250.19 36.83) (xy 250.19 41.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0bb151f4-1194-401f-a9b5-dc23ef88f702")
+		(uuid "0c18b13a-374e-4eea-8717-2fbc41cbddb2")
 	)
 	(wire
 		(pts
@@ -9128,7 +9155,7 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 31.75) (xy 266.7 31.75)
+			(xy 267.97 31.75) (xy 265.43 31.75)
 		)
 		(stroke
 			(width 0)
@@ -9145,16 +9172,6 @@
 			(type default)
 		)
 		(uuid "1c3782f7-7b0c-4ef2-b358-8896e7313d9b")
-	)
-	(wire
-		(pts
-			(xy 246.38 60.96) (xy 248.92 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1cdc5ac9-f518-48e1-bf62-e450e3c5f523")
 	)
 	(wire
 		(pts
@@ -9208,7 +9225,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 16.51) (xy 245.11 16.51)
+			(xy 242.57 20.32) (xy 270.51 20.32)
 		)
 		(stroke
 			(width 0)
@@ -9268,7 +9285,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 16.51) (xy 245.11 29.21)
+			(xy 242.57 20.32) (xy 242.57 29.21)
 		)
 		(stroke
 			(width 0)
@@ -9418,16 +9435,6 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 50.8) (xy 246.38 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2cb11c2e-9ee8-4c07-aeac-265dc6b3d534")
-	)
-	(wire
-		(pts
 			(xy 44.45 146.05) (xy 44.45 149.86)
 		)
 		(stroke
@@ -9468,16 +9475,6 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 16.51) (xy 266.7 16.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "335886b9-746e-4939-99fd-5ae6b30cf0a8")
-	)
-	(wire
-		(pts
 			(xy 127 62.23) (xy 129.54 62.23)
 		)
 		(stroke
@@ -9498,7 +9495,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 60.96) (xy 257.81 60.96)
+			(xy 254 71.12) (xy 256.54 71.12)
 		)
 		(stroke
 			(width 0)
@@ -9568,6 +9565,16 @@
 	)
 	(wire
 		(pts
+			(xy 237.49 71.12) (xy 238.76 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "394466d1-c26c-44b0-af18-d9de22586b8a")
+	)
+	(wire
+		(pts
 			(xy 195.58 149.86) (xy 199.39 149.86)
 		)
 		(stroke
@@ -9608,6 +9615,16 @@
 	)
 	(wire
 		(pts
+			(xy 242.57 59.69) (xy 242.57 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3af75d82-6de9-4a20-9c3a-8edbb2dbdcfd")
+	)
+	(wire
+		(pts
 			(xy 41.91 102.87) (xy 41.91 104.14)
 		)
 		(stroke
@@ -9618,23 +9635,13 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 34.29) (xy 247.65 45.72)
+			(xy 245.11 34.29) (xy 245.11 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "3be51113-5940-4b5e-aff2-dddc2a7ee1c5")
-	)
-	(wire
-		(pts
-			(xy 270.51 52.07) (xy 270.51 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c0a4f8a-aa9a-4c1c-811a-20d2bdbd64ca")
 	)
 	(wire
 		(pts
@@ -9655,6 +9662,16 @@
 			(type default)
 		)
 		(uuid "3c2abdce-faba-468c-8717-86899473fcb3")
+	)
+	(wire
+		(pts
+			(xy 267.97 26.67) (xy 270.51 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d8c849e-ca57-4b45-b7dd-3fe5098b4574")
 	)
 	(wire
 		(pts
@@ -9768,13 +9785,23 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 31.75) (xy 247.65 31.75)
+			(xy 250.19 31.75) (xy 245.11 31.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "42cefbe3-c61c-42c1-b177-3b6c7cc99844")
+	)
+	(wire
+		(pts
+			(xy 275.59 44.45) (xy 274.32 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "438304c7-27e9-4b26-aeb5-58350f9fbbc4")
 	)
 	(wire
 		(pts
@@ -9868,6 +9895,16 @@
 	)
 	(wire
 		(pts
+			(xy 271.78 58.42) (xy 274.32 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46f267d2-0d53-443a-ad82-f15783fbe44e")
+	)
+	(wire
+		(pts
 			(xy 67.31 102.87) (xy 76.2 102.87)
 		)
 		(stroke
@@ -9938,6 +9975,16 @@
 	)
 	(wire
 		(pts
+			(xy 270.51 41.91) (xy 265.43 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f9f7311-c218-405e-b55b-9d5408753190")
+	)
+	(wire
+		(pts
 			(xy 36.83 123.19) (xy 39.37 123.19)
 		)
 		(stroke
@@ -9958,13 +10005,13 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 50.8) (xy 271.78 50.8)
+			(xy 275.59 45.72) (xy 275.59 44.45)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "51d2bbd4-515e-47f2-9d10-610c8bbe35d9")
+		(uuid "510b332e-74fd-4e61-b79d-90076567c4ed")
 	)
 	(wire
 		(pts
@@ -9998,7 +10045,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 31.75) (xy 247.65 22.86)
+			(xy 245.11 31.75) (xy 245.11 22.86)
 		)
 		(stroke
 			(width 0)
@@ -10168,16 +10215,6 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 40.64) (xy 251.46 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "623be9bc-df16-4fdc-aa28-fbad55c8846b")
-	)
-	(wire
-		(pts
 			(xy 80.01 53.34) (xy 85.09 53.34)
 		)
 		(stroke
@@ -10225,6 +10262,16 @@
 			(type default)
 		)
 		(uuid "66c70113-e8a1-418c-bab9-73b05846cf70")
+	)
+	(wire
+		(pts
+			(xy 237.49 60.96) (xy 226.06 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6782caa5-0294-4c81-9ac6-b172c6c72ea7")
 	)
 	(wire
 		(pts
@@ -10308,6 +10355,16 @@
 	)
 	(wire
 		(pts
+			(xy 242.57 29.21) (xy 242.57 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d083ad7-9f30-462e-8f33-b37b97bc17af")
+	)
+	(wire
+		(pts
 			(xy 77.47 175.26) (xy 58.42 175.26)
 		)
 		(stroke
@@ -10355,6 +10412,16 @@
 			(type default)
 		)
 		(uuid "6ee78b66-80c5-4cb4-8383-0559e0636018")
+	)
+	(wire
+		(pts
+			(xy 266.7 29.21) (xy 266.7 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6eefcffb-f58a-4f8c-b0d2-d9517ed8b8d8")
 	)
 	(wire
 		(pts
@@ -10548,7 +10615,7 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 50.8) (xy 269.24 50.8)
+			(xy 265.43 58.42) (xy 271.78 58.42)
 		)
 		(stroke
 			(width 0)
@@ -10598,16 +10665,6 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 34.29) (xy 273.05 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81bbee6c-99a0-478a-9d2f-46aa623be0d6")
-	)
-	(wire
-		(pts
 			(xy 152.4 52.07) (xy 153.67 52.07)
 		)
 		(stroke
@@ -10615,6 +10672,16 @@
 			(type default)
 		)
 		(uuid "81e92f30-ce64-443a-aac2-8c51b06c9b63")
+	)
+	(wire
+		(pts
+			(xy 242.57 29.21) (xy 250.19 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "821ca08f-7ff6-4ae6-96a7-8249065452db")
 	)
 	(wire
 		(pts
@@ -10638,6 +10705,26 @@
 	)
 	(wire
 		(pts
+			(xy 265.43 34.29) (xy 270.51 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "860c5c17-62d2-4282-8750-9551f0cf38cb")
+	)
+	(wire
+		(pts
+			(xy 265.43 36.83) (xy 265.43 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86230f41-8c4a-4bc4-94e2-87a0c8e9e054")
+	)
+	(wire
+		(pts
 			(xy 195.58 62.23) (xy 195.58 60.96)
 		)
 		(stroke
@@ -10655,16 +10742,6 @@
 			(type default)
 		)
 		(uuid "87dc2f2f-2d9c-4f31-869d-80f32c59616c")
-	)
-	(wire
-		(pts
-			(xy 245.11 29.21) (xy 245.11 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "880c245f-dc10-44c3-810a-c3743364e344")
 	)
 	(wire
 		(pts
@@ -10768,7 +10845,7 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 48.26) (xy 271.78 48.26)
+			(xy 265.43 55.88) (xy 274.32 55.88)
 		)
 		(stroke
 			(width 0)
@@ -11118,16 +11195,6 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 21.59) (xy 266.7 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a7e35ad2-5716-44b8-98b1-4e343bb3b673")
-	)
-	(wire
-		(pts
 			(xy 29.21 168.91) (xy 30.48 168.91)
 		)
 		(stroke
@@ -11248,6 +11315,16 @@
 	)
 	(wire
 		(pts
+			(xy 237.49 71.12) (xy 237.49 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b63a2f27-d87e-4145-bec7-37b9880bbc84")
+	)
+	(wire
+		(pts
 			(xy 139.7 189.23) (xy 149.86 189.23)
 		)
 		(stroke
@@ -11308,6 +11385,16 @@
 	)
 	(wire
 		(pts
+			(xy 265.43 29.21) (xy 266.7 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "becdc362-198e-4608-bf90-c6d1255f5ad5")
+	)
+	(wire
+		(pts
 			(xy 139.7 173.99) (xy 144.78 173.99)
 		)
 		(stroke
@@ -11358,7 +11445,7 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 22.86) (xy 269.24 31.75)
+			(xy 267.97 22.86) (xy 267.97 26.67)
 		)
 		(stroke
 			(width 0)
@@ -11418,23 +11505,13 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 22.86) (xy 269.24 22.86)
+			(xy 245.11 22.86) (xy 267.97 22.86)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c3df1bf8-b8f2-4b7d-b23d-f17f5bfd9197")
-	)
-	(wire
-		(pts
-			(xy 238.76 60.96) (xy 226.06 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5744ead-5da9-4d35-8af5-067a307ffa11")
 	)
 	(wire
 		(pts
@@ -11608,7 +11685,7 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 16.51) (xy 273.05 21.59)
+			(xy 270.51 20.32) (xy 270.51 21.59)
 		)
 		(stroke
 			(width 0)
@@ -11645,16 +11722,6 @@
 			(type default)
 		)
 		(uuid "d4dbb0ff-d8d9-4a3e-80ea-00416e984aec")
-	)
-	(wire
-		(pts
-			(xy 266.7 40.64) (xy 266.7 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d4ee2f53-6be9-4308-bc40-4e38ca57f296")
 	)
 	(wire
 		(pts
@@ -11738,16 +11805,6 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 60.96) (xy 257.81 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc1f1e2c-0f3f-4570-a0d3-1ee59eba56d8")
-	)
-	(wire
-		(pts
 			(xy 168.91 26.67) (xy 168.91 27.94)
 		)
 		(stroke
@@ -11768,7 +11825,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 40.64) (xy 251.46 40.64)
+			(xy 265.43 41.91) (xy 250.19 41.91)
 		)
 		(stroke
 			(width 0)
@@ -11788,7 +11845,7 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 34.29) (xy 247.65 34.29)
+			(xy 250.19 34.29) (xy 245.11 34.29)
 		)
 		(stroke
 			(width 0)
@@ -11865,6 +11922,16 @@
 			(type default)
 		)
 		(uuid "e7585b62-61e5-4c1a-86a8-0579b0717b08")
+	)
+	(wire
+		(pts
+			(xy 267.97 26.67) (xy 267.97 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e835a943-6ac7-4fd1-81d6-9490d17c6110")
 	)
 	(wire
 		(pts
@@ -12048,7 +12115,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 45.72) (xy 254 45.72)
+			(xy 245.11 53.34) (xy 250.19 53.34)
 		)
 		(stroke
 			(width 0)
@@ -12145,16 +12212,6 @@
 			(type default)
 		)
 		(uuid "fb059092-eab9-41b1-8ea7-9d13a6a0606e")
-	)
-	(wire
-		(pts
-			(xy 245.11 29.21) (xy 251.46 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fbc1a56f-f697-488f-b72f-293db3392374")
 	)
 	(wire
 		(pts
@@ -12708,6 +12765,30 @@
 			)
 		)
 	)
+	(global_label "5Va"
+		(shape input)
+		(at 250.19 41.91 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify right)
+		)
+		(uuid "2d339110-767e-417d-b729-a51083069805")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 245.0694 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "A1"
 		(shape input)
 		(at 231.14 41.91 0)
@@ -12972,30 +13053,6 @@
 			)
 		)
 	)
-	(global_label "5Vd"
-		(shape input)
-		(at 266.7 40.64 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 0.9 0.9)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "56bd59f0-e8dd-42c1-b796-56e41ebc6dfd")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 271.8206 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "5Va"
 		(shape input)
 		(at 72.39 76.2 0)
@@ -13044,9 +13101,9 @@
 			)
 		)
 	)
-	(global_label "5Va"
+	(global_label "5Vd"
 		(shape input)
-		(at 271.78 48.26 0)
+		(at 274.32 55.88 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13058,7 +13115,7 @@
 		)
 		(uuid "5fcb8ddf-c431-43dd-811e-dc3e24a9b70f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 276.9006 48.26 0)
+			(at 279.4406 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13107,30 +13164,6 @@
 		(uuid "62da9fff-ac4f-49d9-9a17-c1ffc12d61bf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 236.432 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "voltmeter"
-		(shape input)
-		(at 273.05 43.18 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 0.9 0.9)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "67f4db22-49a0-49ff-8163-07ab990b117d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 282.0277 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13310,7 +13343,7 @@
 	)
 	(global_label "D8"
 		(shape input)
-		(at 271.78 50.8 0)
+		(at 274.32 58.42 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13322,7 +13355,7 @@
 		)
 		(uuid "76031867-85db-45b9-aaa6-983043e0bd53")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 276.2149 50.8 0)
+			(at 278.7549 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13467,6 +13500,30 @@
 		(uuid "88b32395-c22b-441d-8123-834ac7798b11")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 168.698 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "voltmeter"
+		(shape input)
+		(at 259.08 44.45 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify right)
+		)
+		(uuid "8904b53b-76e0-4322-a695-f33ad92e57f5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 250.1023 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16686,7 +16743,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 242.57 60.96 270)
+		(at 242.57 71.12 270)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -16695,7 +16752,7 @@
 		(dnp no)
 		(uuid "362f9301-b447-49ae-9759-c4131ecac01c")
 		(property "Reference" "R6"
-			(at 242.57 56.642 90)
+			(at 242.57 66.802 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16703,7 +16760,7 @@
 			)
 		)
 		(property "Value" "390Ω"
-			(at 242.57 58.42 90)
+			(at 242.57 68.58 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16712,7 +16769,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 242.57 62.738 90)
+			(at 242.57 72.898 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16721,7 +16778,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 242.57 60.96 0)
+			(at 242.57 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16730,7 +16787,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 242.57 60.96 0)
+			(at 242.57 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17849,6 +17906,77 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 270.51 38.1 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4b09750a-471c-49c3-a4b0-76842814137b")
+		(property "Reference" "R3"
+			(at 271.78 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10kΩ"
+			(at 271.78 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 268.732 38.1 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 270.51 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 270.51 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e230ca75-859c-4928-860f-7010bf9bb4c0")
+		)
+		(pin "2"
+			(uuid "165ab7d7-6dd1-4b70-8c99-fc7c714af45d")
+		)
+		(instances
+			(project "electromagneticMarbleMachine"
+				(path "/599574c5-ce89-47df-9d8e-ef9e12b057f6"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 139.7 185.42 180)
 		(unit 1)
 		(exclude_from_sim no)
@@ -17999,77 +18127,6 @@
 			(project "electromagneticMarbleMachine"
 				(path "/599574c5-ce89-47df-9d8e-ef9e12b057f6"
 					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 273.05 30.48 0)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "4f5d49e8-af66-492a-ae8a-67e194793adf")
-		(property "Reference" "R2"
-			(at 274.32 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10kΩ"
-			(at 274.32 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(bold yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 271.272 30.48 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 273.05 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 273.05 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "751f6e35-c47c-4047-9584-b8c341c49c28")
-		)
-		(pin "2"
-			(uuid "6651d7ea-4fc1-40ba-951f-c2205151746f")
-		)
-		(instances
-			(project "electromagneticMarbleMachine"
-				(path "/599574c5-ce89-47df-9d8e-ef9e12b057f6"
-					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -18508,6 +18565,77 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 270.51 30.48 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "58f23499-faf0-4c7f-a6e5-91a903c9dc98")
+		(property "Reference" "R2"
+			(at 271.78 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "51kΩ"
+			(at 271.78 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 268.732 30.48 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 270.51 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 270.51 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8041dffc-7d5c-4ca4-97ed-61d5d849ac09")
+		)
+		(pin "2"
+			(uuid "4044d09f-716e-4cd0-93b5-e6724b933c63")
+		)
+		(instances
+			(project "electromagneticMarbleMachine"
+				(path "/599574c5-ce89-47df-9d8e-ef9e12b057f6"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:Earth")
 		(at 72.39 143.51 0)
 		(unit 1)
@@ -18710,6 +18838,73 @@
 			(project "electromagneticMarbleMachine"
 				(path "/599574c5-ce89-47df-9d8e-ef9e12b057f6"
 					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:Earth")
+		(at 242.57 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5b16f508-aa9a-4067-8ed9-19efa0685c90")
+		(property "Reference" "#PWR05"
+			(at 242.57 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Earth"
+			(at 242.57 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 242.57 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 242.57 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 242.57 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e8acdb7f-871e-42b9-a6b3-dfc2f62ed546")
+		)
+		(instances
+			(project "electromagneticMarbleMachine"
+				(path "/599574c5-ce89-47df-9d8e-ef9e12b057f6"
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -20013,7 +20208,7 @@
 	)
 	(symbol
 		(lib_id "Isolator:4N28")
-		(at 261.62 48.26 0)
+		(at 257.81 55.88 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -20021,7 +20216,7 @@
 		(dnp no)
 		(uuid "695aab7b-37cc-4010-8085-ca6d3957e083")
 		(property "Reference" "U3"
-			(at 261.62 41.402 0)
+			(at 257.81 49.022 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20029,7 +20224,7 @@
 			)
 		)
 		(property "Value" "4N28"
-			(at 261.62 43.18 0)
+			(at 257.81 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20038,7 +20233,7 @@
 			)
 		)
 		(property "Footprint" "Package_DIP:DIP-6_W7.62mm"
-			(at 256.54 53.34 0)
+			(at 252.73 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20049,7 +20244,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/83725/4n25.pdf"
-			(at 261.62 48.26 0)
+			(at 257.81 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20059,7 +20254,7 @@
 			)
 		)
 		(property "Description" "DC Optocoupler Base Connected, Vce 30V, CTR 10%, Viso 2500V, DIP6"
-			(at 261.62 48.26 0)
+			(at 257.81 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20172,7 +20367,7 @@
 	)
 	(symbol
 		(lib_id "Timer:NE555P")
-		(at 259.08 33.02 0)
+		(at 257.81 33.02 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -20180,7 +20375,7 @@
 		(dnp no)
 		(uuid "6bd50588-fe44-4950-8e78-064eee4f4dbf")
 		(property "Reference" "U2"
-			(at 259.08 24.13 0)
+			(at 257.81 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20188,7 +20383,7 @@
 			)
 		)
 		(property "Value" "NE555P"
-			(at 259.334 26.162 0)
+			(at 258.064 26.162 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20198,7 +20393,7 @@
 			)
 		)
 		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
-			(at 275.59 43.18 0)
+			(at 274.32 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20207,7 +20402,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ne555.pdf"
-			(at 280.67 43.18 0)
+			(at 279.4 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20216,7 +20411,7 @@
 			)
 		)
 		(property "Description" "Precision Timers, 555 compatible,  PDIP-8"
-			(at 260.858 48.514 0)
+			(at 259.588 48.514 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20503,78 +20698,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 273.05 38.1 0)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "76ffeafd-31e7-4d1b-9e59-2fa534a5347b")
-		(property "Reference" "R3"
-			(at 274.574 37.084 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "910kΩ"
-			(at 274.574 39.624 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(bold yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 271.272 38.1 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 273.05 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 273.05 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "6aafdd73-ba62-4624-8716-77c4f400fc0c")
-		)
-		(pin "2"
-			(uuid "462acb65-502f-4a69-9461-6cf55f82c1d8")
-		)
-		(instances
-			(project "electromagneticMarbleMachine"
-				(path "/599574c5-ce89-47df-9d8e-ef9e12b057f6"
-					(reference "R3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 250.19 50.8 270)
+		(at 246.38 58.42 270)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -20583,15 +20707,15 @@
 		(dnp no)
 		(uuid "78772735-8514-4886-89cf-0820b025cf53")
 		(property "Reference" "R4"
-			(at 250.19 46.99 90)
+			(at 246.38 54.61 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "2k2Ω"
-			(at 250.19 48.768 90)
+		(property "Value" "270Ω"
+			(at 246.38 56.388 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20600,7 +20724,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 250.19 52.578 90)
+			(at 246.38 60.198 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20609,7 +20733,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 250.19 50.8 0)
+			(at 246.38 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20618,7 +20742,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 250.19 50.8 0)
+			(at 246.38 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20768,7 +20892,7 @@
 	)
 	(symbol
 		(lib_id "power:Earth_Clean")
-		(at 270.51 59.69 0)
+		(at 271.78 66.04 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -20777,7 +20901,7 @@
 		(fields_autoplaced yes)
 		(uuid "7a0006dc-0886-476d-a9d9-b0a4a8b9b536")
 		(property "Reference" "#PWR07"
-			(at 270.51 67.31 0)
+			(at 271.78 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20786,7 +20910,7 @@
 			)
 		)
 		(property "Value" "Earth_Clean"
-			(at 270.51 66.04 0)
+			(at 271.78 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20795,7 +20919,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 270.51 60.96 0)
+			(at 271.78 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20804,7 +20928,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 270.51 60.96 0)
+			(at 271.78 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20813,7 +20937,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"Earth_Clean\""
-			(at 270.51 59.69 0)
+			(at 271.78 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22521,7 +22645,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 270.51 55.88 0)
+		(at 271.78 62.23 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -22529,7 +22653,7 @@
 		(dnp no)
 		(uuid "a47690e4-85c4-4d13-b807-14a6ad52a614")
 		(property "Reference" "R5"
-			(at 271.78 54.61 0)
+			(at 273.05 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22538,7 +22662,7 @@
 			)
 		)
 		(property "Value" "2k0Ω"
-			(at 271.78 57.15 0)
+			(at 273.05 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22548,7 +22672,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 268.732 55.88 90)
+			(at 270.002 62.23 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22557,7 +22681,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 270.51 55.88 0)
+			(at 271.78 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22566,7 +22690,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 270.51 55.88 0)
+			(at 271.78 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23525,6 +23649,75 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 262.89 44.45 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "af551fac-2ef4-47f9-a8c2-d52afbb1f816")
+		(property "Reference" "R38"
+			(at 262.89 46.736 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "510kΩ"
+			(at 262.89 48.514 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 262.89 42.672 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 262.89 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 262.89 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e543d795-87da-4d04-8072-f858191b47f0")
+		)
+		(pin "2"
+			(uuid "c03ffe69-e268-4d25-9521-12aece01b6d7")
+		)
+		(instances
+			(project "electromagneticMarbleMachine"
+				(path "/599574c5-ce89-47df-9d8e-ef9e12b057f6"
+					(reference "R38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:Q_Photo_NPN")
 		(at 29.21 88.9 0)
 		(unit 1)
@@ -23589,73 +23782,6 @@
 			(project "electromagneticMarbleMachine"
 				(path "/599574c5-ce89-47df-9d8e-ef9e12b057f6"
 					(reference "Q3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:Earth_Clean")
-		(at 245.11 50.8 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b0dcd6e3-25ad-41c0-a7b8-104c540fb776")
-		(property "Reference" "#PWR05"
-			(at 245.11 58.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "Earth_Clean"
-			(at 245.11 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 245.11 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 245.11 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"Earth_Clean\""
-			(at 245.11 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "70d53442-cdd9-4fd3-8cb0-2b9c13c19221")
-		)
-		(instances
-			(project "electromagneticMarbleMachine"
-				(path "/599574c5-ce89-47df-9d8e-ef9e12b057f6"
-					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -24033,7 +24159,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 273.05 24.13 0)
+		(at 270.51 24.13 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -24041,7 +24167,7 @@
 		(dnp no)
 		(uuid "b8c8ba91-40e3-4b6c-8cae-558a7a93b484")
 		(property "Reference" "C2"
-			(at 274.828 23.114 0)
+			(at 272.288 23.114 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24049,8 +24175,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.01uF"
-			(at 274.828 25.019 0)
+		(property "Value" "10nF"
+			(at 272.288 25.019 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24060,7 +24186,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm"
-			(at 273.05 24.13 0)
+			(at 270.51 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24069,7 +24195,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 273.05 24.13 0)
+			(at 270.51 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24078,7 +24204,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 273.05 24.13 0)
+			(at 270.51 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24452,6 +24578,73 @@
 			(project "electromagneticMarbleMachine"
 				(path "/599574c5-ce89-47df-9d8e-ef9e12b057f6"
 					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:Earth")
+		(at 275.59 45.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bd825269-3f5a-4483-93dd-ef8b1dfb5392")
+		(property "Reference" "#PWR033"
+			(at 275.59 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Earth"
+			(at 275.59 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 275.59 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 275.59 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 275.59 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1d43066b-a8c0-4640-8b03-231ed164474f")
+		)
+		(instances
+			(project "electromagneticMarbleMachine"
+				(path "/599574c5-ce89-47df-9d8e-ef9e12b057f6"
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -26267,77 +26460,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 266.7 19.05 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "de365cf6-565c-485a-9108-6e11aa58b602")
-		(property "Reference" "C1"
-			(at 264.922 18.034 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.01uF"
-			(at 264.922 19.939 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(bold yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm"
-			(at 266.7 19.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 266.7 19.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 266.7 19.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "174adf02-7eee-453d-a368-8ed3c031c863")
-		)
-		(pin "2"
-			(uuid "9fd155af-88a4-47cc-93fe-927155874a4f")
-		)
-		(instances
-			(project "electromagneticMarbleMachine"
-				(path "/599574c5-ce89-47df-9d8e-ef9e12b057f6"
-					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:Earth")
 		(at 114.3 95.25 0)
 		(unit 1)
@@ -26469,6 +26591,75 @@
 			(project "electromagneticMarbleMachine"
 				(path "/599574c5-ce89-47df-9d8e-ef9e12b057f6"
 					(reference "Q8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 270.51 44.45 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e0f22119-e053-4614-820a-989cfadbfa75")
+		(property "Reference" "R37"
+			(at 270.51 46.736 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10kΩ"
+			(at 270.51 48.514 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 270.51 42.672 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 270.51 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 270.51 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "73384183-52ed-426d-aaeb-e124fd2bf900")
+		)
+		(pin "2"
+			(uuid "57bea051-0bbd-414c-859c-32759f381686")
+		)
+		(instances
+			(project "electromagneticMarbleMachine"
+				(path "/599574c5-ce89-47df-9d8e-ef9e12b057f6"
+					(reference "R37")
 					(unit 1)
 				)
 			)
@@ -26909,7 +27100,7 @@
 	)
 	(symbol
 		(lib_id "dk_LED-Indication-Discrete:151033RS03000")
-		(at 254 60.96 0)
+		(at 251.46 71.12 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -26918,7 +27109,7 @@
 		(dnp no)
 		(uuid "e6683b5c-ecc1-4873-9ee2-9e5f65f88518")
 		(property "Reference" "D3"
-			(at 252.73 56.515 0)
+			(at 250.19 66.675 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26926,7 +27117,7 @@
 			)
 		)
 		(property "Value" "White LED"
-			(at 252.73 58.42 0)
+			(at 250.19 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26935,7 +27126,7 @@
 			)
 		)
 		(property "Footprint" "LED_THT:LED_D5.0mm"
-			(at 259.08 66.04 0)
+			(at 256.54 76.2 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -26945,7 +27136,7 @@
 			)
 		)
 		(property "Datasheet" "https://katalog.we-online.de/led/datasheet/151033RS03000.pdf"
-			(at 259.08 68.58 0)
+			(at 256.54 78.74 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -26955,7 +27146,7 @@
 			)
 		)
 		(property "Description" "LED RED CLEAR 3MM ROUND T/H"
-			(at 259.08 86.36 0)
+			(at 256.54 96.52 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -26965,7 +27156,7 @@
 			)
 		)
 		(property "Digi-Key_PN" "732-5013-ND"
-			(at 259.08 71.12 0)
+			(at 256.54 81.28 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -26975,7 +27166,7 @@
 			)
 		)
 		(property "MPN" "151033RS03000"
-			(at 259.08 73.66 0)
+			(at 256.54 83.82 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -26985,7 +27176,7 @@
 			)
 		)
 		(property "Category" "Optoelectronics"
-			(at 259.08 76.2 0)
+			(at 256.54 86.36 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -26995,7 +27186,7 @@
 			)
 		)
 		(property "Family" "LED Indication - Discrete"
-			(at 259.08 78.74 0)
+			(at 256.54 88.9 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -27005,7 +27196,7 @@
 			)
 		)
 		(property "DK_Datasheet_Link" "https://katalog.we-online.de/led/datasheet/151033RS03000.pdf"
-			(at 259.08 81.28 0)
+			(at 256.54 91.44 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -27015,7 +27206,7 @@
 			)
 		)
 		(property "DK_Detail_Page" "/product-detail/en/wurth-electronics-inc/151033RS03000/732-5013-ND/4490003"
-			(at 259.08 83.82 0)
+			(at 256.54 93.98 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -27025,7 +27216,7 @@
 			)
 		)
 		(property "Manufacturer" "Wurth Electronics Inc."
-			(at 259.08 88.9 0)
+			(at 256.54 99.06 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -27035,7 +27226,7 @@
 			)
 		)
 		(property "Status" "Active"
-			(at 259.08 91.44 0)
+			(at 256.54 101.6 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -28852,7 +29043,7 @@
 	)
 	(symbol
 		(lib_id "power:Earth_Clean")
-		(at 257.81 62.23 0)
+		(at 256.54 71.12 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -28861,7 +29052,7 @@
 		(fields_autoplaced yes)
 		(uuid "febbc306-eb73-4d89-b5a8-53998fa364f8")
 		(property "Reference" "#PWR08"
-			(at 257.81 69.85 0)
+			(at 256.54 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28870,7 +29061,7 @@
 			)
 		)
 		(property "Value" "Earth_Clean"
-			(at 257.81 68.58 0)
+			(at 256.54 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28879,7 +29070,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 257.81 63.5 0)
+			(at 256.54 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28888,7 +29079,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 257.81 63.5 0)
+			(at 256.54 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28897,7 +29088,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"Earth_Clean\""
-			(at 257.81 62.23 0)
+			(at 256.54 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)

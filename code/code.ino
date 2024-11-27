@@ -6,10 +6,10 @@
 U8G2_SSD1306_128X64_NONAME_F_HW_I2C u8g2(U8G2_R0, -1, A5, A4);
 
 uint16_t capVoltage = 0, setVoltage = 0; // Changed from float to uint16_t
-uint16_t frequency = 0; // Changed from float to uint16_t
+uint16_t frequency; // Changed from float to uint16_t
 
 const uint8_t potentiometer = A0, receiverIR = A1, hallEffect = A2;
-const uint8_t buttonPin = 7, bleed = 9, dischargePin = 10, chargePin = 11, solenoidPin = 12, indicatorLED = 13;
+const uint8_t shunt = 6, buttonPin = 7, bleedPin = 9, dischargePin = 10, chargePin = 11, solenoidPin = 12, indicatorLED = 13;
 const uint8_t debounce = 20, holdTime = 2000;
 
 bool mode = false;
@@ -25,10 +25,10 @@ unsigned long bup; // time the button was released
 #define centreX(text) ((128 - u8g2.getStrWidth(text)) / 2)
 
 void setup() {
-  Serial.begin(57600);  // Start serial communication
   FreqMeasure.begin();
 
-  pinMode(bleed, OUTPUT);
+  pinMode(bleedPin, OUTPUT);
+  pinMode(shunt, INPUT);
   pinMode(buttonPin, INPUT);
   pinMode(chargePin, OUTPUT);
   pinMode(dischargePin, OUTPUT);
@@ -147,12 +147,14 @@ void discharge() {
   u8g2.setFont(u8g2_font_profont17_tr);
   u8g2.print(F("DISCHARGING"));
   u8g2.sendBuffer();
-  digitalWrite(solenoidPin, HIGH);
+  // digitalWrite(solenoidPin, HIGH);
   while (analogRead(receiverIR) < 512);
-  digitalWrite(solenoidPin, LOW);
+  // digitalWrite(solenoidPin, LOW);
   digitalWrite(dischargePin, HIGH);
+  digitalWrite(indicatorLED, HIGH);
   delay(1000);
   digitalWrite(dischargePin, LOW);
+  digitalWrite(indicatorLED, LOW);
 }
 
 void drawHeader() {
@@ -167,6 +169,14 @@ void drawHeader() {
 void checkButton() {
   static enum { IDLE, PRESSED, HELD } buttonState = IDLE;
   b = digitalRead(buttonPin);
+
+  if (digitalRead(shunt == HIGH)) {
+    digitalWrite(bleedPin, HIGH);
+    digitalWrite(indicatorLED, HIGH);
+    delay(10000);
+    digitalWrite(bleedPin, LOW);
+    digitalWrite(indicatorLED, LOW);
+  }
   
   switch (buttonState) {
     case IDLE:
@@ -219,8 +229,10 @@ void loop() {
     f = FreqMeasure.read();
     sum = sum + f;
     count = count + 1;
-    if (count > 1) {
-      frequency = FreqMeasure.countToFrequency(sum / count);
+    if (count > 5) {
+      if (FreqMeasure.countToFrequency(sum / count) >= 500) {
+        frequency = FreqMeasure.countToFrequency(sum / count);
+      }
       sum = 0;
       count = 0;
     }
@@ -232,11 +244,15 @@ void loop() {
   hallValue = analogRead(hallEffect);  
 
   setVoltage = map(analogRead(potentiometer), 10, 1013, 20, 80) * 5;  
-  capVoltage = (uint16_t)(47.05 * exp(0.002425 * frequency)) - 37.87;  
+  capVoltage = (uint16_t)(((2 * ((-1.4647 * frequency) + 1105.3)) + 5) / 10) * 5;
+  
   if (setVoltage > capVoltage) {
-    charging();
+    charging(); 
   } else {
-    mode ? automatic() : manual();
+    digitalWrite(chargePin, LOW);
+    if (mode == true) {
+      automatic();
+    }
   }
   
   u8g2.sendBuffer();
